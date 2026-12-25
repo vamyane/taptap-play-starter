@@ -29,7 +29,7 @@ node serve.js 8080
 
 ```bash
 npm test
-# 24 项，零依赖：tap-host 18 项（假 DOM + 假时钟）+ dom-i18n 6 项
+# 18 项，零依赖：tap-host 12 项（假 DOM + 假时钟）+ dom-i18n 6 项
 ```
 
 ## 接入到你的游戏
@@ -75,7 +75,7 @@ taptap-play-starter/
 ├── docs/
 │   ├── PROTOCOL.md      # 消息表、生命周期、安全区、存档
 │   └── CHECKLIST.md     # 上架避坑清单（含实测踩过的 8 个坑）
-├── test/                # 24 项测试（node:test，零依赖）
+├── test/                # 18 项测试（node:test，零依赖）
 ├── serve.js             # 20 行静态服务器（node serve.js 8080）
 └── package.json
 ```
