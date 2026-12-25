@@ -1,0 +1,20 @@
+{
+  "title": "Spot Tap",
+  "desc": "Tap the lit tile before it moves. Three misses ends the round.",
+  "category": "casual",
+  "tags": ["Casual", "Reaction"],
+  "howto": [
+    "Tap the tile that lights up",
+    "The next tile lights up right away",
+    "Three misses ends the round",
+    "Clear 12 tiles to win the round"
+  ],
+  "hint": "Tap the lit tile",
+  "inputs": ["tap", "mouse"],
+  "platforms": ["mobile", "desktop"],
+  "orientation": "any",
+  "mark": "✦",
+  "poster": "#101826",
+  "ai": true,
+  "takeover": "fresh"
+}

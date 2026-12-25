@@ -1,0 +1,12 @@
+{
+  "name": "taptap-play-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TapTap Play (play.taptap.com open works) H5 starter: host protocol bridge + demo/takeover bot + DOM i18n mapper + acceptance checklist",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node serve.js 8080",
+    "test": "node --test test/tap-host.test.mjs test/dom-i18n.test.mjs"
+  }
+}
